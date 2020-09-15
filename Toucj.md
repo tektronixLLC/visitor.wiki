@@ -1,0 +1,6 @@
+Visitor  several industries in Dubai, Sharjah, Ajman, Abu Dhabi etc. Our visitor management system helps businesses streamline their entire visitor management process, right from the registration. The reports dashboard generates some engaging reports that helps you understand the visitor data during a better way.
+Improve the safety and security of your facility with Visitor   end-to-end touch less visitor processing solutions.
+
+No-touch visitor check-in
+To keep your workplace safe from COVID-19 and other illnesses, Tektronix  is launching the first "No Touch" **visitor management system** with  Emirates id integrated 
+**Touchless visitor** sign-in helps stop the spread of germs. This results in fewer sick days and more productivity. Tektron touch less check-in literally keeps your workplace working. Want to understand when visitors arrive with instant reception notifications to employees? Check! Need employees to see themselves in and out? Tektron does that too. Touch less Visitor Management Systems Abu Dhabi [Touchless visitor management system for Schools](https://tektronixllc.ae/uae-visitor-management-system/) ,[Touch less Visitor Management Systems](https://tektronixllc.ae/uae-visitor-management-system/)
